@@ -1,7 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package spc.edu;
 import java.util.Scanner;
 
@@ -40,6 +37,6 @@ public static String TinhThuongMoi(int a, int b) {
     return String.format("%.2f", (float) a / b);
     
 }
-    }
+ }
         
  
